@@ -168,32 +168,6 @@ textarea:focus-visible {
 
 .hero-figure { margin: 0; }
 
-.facts-strip {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(4, auto);
-  justify-content: space-between;
-  gap: 12px 28px;
-  margin: 0;
-  padding: 18px 0 20px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 15px;
-}
-
-.facts-strip li { position: relative; padding-left: 18px; }
-
-.facts-strip li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--sky);
-}
-
 .hero-figure figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
 
 /* ---------- 3b. Home: how we invest ---------- */
@@ -587,7 +561,6 @@ footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
   .idea-hedge { margin-top: 38px; }
   .only-wide { display: none; }
   .only-narrow { display: block; }
-  .facts-strip { grid-template-columns: 1fr 1fr; justify-content: start; font-size: 14px; }
 
   .who { grid-template-columns: 1fr; }
   .who-fund::after { display: none; }
