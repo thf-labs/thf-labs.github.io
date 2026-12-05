@@ -470,6 +470,8 @@ footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
 
 .door-card .btn { width: 100%; margin-top: 4px; }
 
+.door-card a.btn { margin-top: 22px; text-align: center; }
+
 .door-card .back { display: inline-block; margin-top: 20px; font-size: 15px; }
 
 /* ---------- 4b. Inside the portal ---------- */
