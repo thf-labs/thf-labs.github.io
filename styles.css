@@ -1,12 +1,12 @@
-/* Texas High Frequency: landing page and portal door.
+/* Texas High Frequency: the home page, and the page that sends old portal links on.
    One stylesheet. No outside libraries, fonts or trackers.
 
    Order of this file:
      1. Colours and base
      2. Top bar and buttons
      3. Home page sections, in page order
-     4. Portal door and inside of the portal
-     6. Phone
+     4. The page that sends old portal links on
+     5. Phone
 */
 
 /* ---------- 1. Colours and base ---------- */
@@ -60,20 +60,6 @@ section { padding: 72px 0; scroll-margin-top: 64px; }
 .section-lead { margin: 0 0 34px; max-width: 38em; color: var(--muted); }
 
 .quiet { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
-
-.tag {
-  display: inline-block;
-  margin-right: 6px;
-  padding: 1px 8px;
-  border: 1px solid var(--line);
-  border-radius: 99px;
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  vertical-align: 1px;
-}
 
 .btn:focus-visible,
 a:focus-visible,
@@ -168,8 +154,6 @@ textarea:focus-visible {
 
 .hero-figure { margin: 0; }
 
-.hero-figure figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
-
 /* ---------- 3b. Home: how we invest ---------- */
 
 #approach .section-lead { margin-bottom: 30px; }
@@ -205,31 +189,12 @@ textarea:focus-visible {
 .key-far { background: var(--orange); }
 .key-back { margin-left: 2px; background: #fff; box-shadow: 0 0 0 2px var(--sky); }
 
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-
-.card {
-  margin: 0;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.card > svg,
-.card-art { width: 100%; height: auto; padding: 18px 18px 10px; background: #1e1e1e; border-bottom: 1px solid var(--line); }
-
-.card-art svg { width: 100%; height: auto; }
-
 /* The grid's cells light up column by column. */
 .cell { animation: cell-in 0.5s both; animation-delay: calc(var(--c) * 45ms); }
 
 @keyframes cell-in { from { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) { .cell { animation: none; } }
-
-.card figcaption { padding: 18px 22px 22px; }
-
-.card p { margin: 0; color: var(--muted); font-size: 16px; }
 
 /* ---------- 3c. Home: the fund, who does what ---------- */
 
@@ -333,8 +298,6 @@ textarea:focus-visible {
 .portal-head img { width: 72px; }
 
 .portal-head .section-lead { margin: 0; }
-
-.where { margin: 10px 0 0; font-size: 14px; color: var(--muted); text-align: center; }
 
 /* One window that shows the inside of the portal. */
 .desk {
@@ -440,7 +403,7 @@ footer a { color: var(--muted); }
 
 footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
 
-/* ---------- 4a. The portal's door ---------- */
+/* ---------- 4. The page that sends old portal links on ---------- */
 
 .door {
   min-height: 100vh;
@@ -466,80 +429,13 @@ footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
 
 .door-card .host { margin: 0; color: var(--muted); font-size: 14px; }
 
-.door-card form { margin-top: 22px; text-align: left; }
-
 .door-card .btn { width: 100%; margin-top: 4px; }
 
 .door-card a.btn { margin-top: 22px; text-align: center; }
 
 .door-card .back { display: inline-block; margin-top: 20px; font-size: 15px; }
 
-/* ---------- 4b. Inside the portal ---------- */
-
-.tabs { display: flex; gap: 6px; margin-left: auto; }
-
-.tabs button {
-  padding: 8px 14px;
-  border: 0;
-  border-bottom: 3px solid transparent;
-  background: none;
-  color: var(--muted);
-  font-family: inherit;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--orange); }
-
-.inside { padding: 44px 0 110px; }
-
-.inside h1 { font-size: 34px; margin-bottom: 8px; }
-
-.inside h2 { margin-top: 44px; font-size: 22px; }
-
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-
-.tile {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 18px;
-}
-
-.tile-label { color: var(--muted); font-size: 14px; }
-
-.tile .blank { display: block; width: 62%; height: 22px; margin: 6px 0; border-radius: 5px; background: var(--line); }
-
-.funds-line { margin: 20px 0 0; background: var(--bg-deep); border: 1px solid var(--line); border-radius: 8px; padding: 18px 18px 14px; }
-
-.funds-line svg { width: 100%; height: auto; }
-
-.funds-line figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
-
-.tile-note { color: var(--muted); font-size: 13px; }
-
-.papers { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--line); }
-
-.papers li {
-  display: grid;
-  grid-template-columns: 1fr 190px auto;
-  gap: 16px;
-  align-items: center;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.paper-date { color: var(--muted); }
-
-.inside .card figcaption { padding: 14px 18px; }
-
-.inside .card h3 { margin: 0; }
-
-/* ---------- 6. Phone ---------- */
+/* ---------- 5. Phone ---------- */
 
 @media (max-width: 780px) {
   body { font-size: 16px; }
@@ -557,7 +453,6 @@ footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
   .hero-main { grid-template-columns: 1fr; padding-top: 36px; padding-bottom: 40px; gap: 30px; }
   .actions .btn { width: 100%; text-align: center; }
 
-  .cards { grid-template-columns: 1fr; }
   .idea { grid-template-columns: 1fr; grid-template-areas: "main" "far" "back" "hedge" "wait"; }
   .idea-back { margin-top: 22px; }
   .idea-hedge { margin-top: 38px; }
@@ -588,13 +483,4 @@ footer .small { flex-basis: 100%; margin: 0; max-width: 60em; }
   form .btn { width: 100%; }
 
   footer nav { margin-left: 0; flex-basis: 100%; flex-wrap: wrap; }
-
-  .top-inside .wrap { flex-wrap: wrap; height: auto; padding-top: 12px; gap: 6px 14px; }
-  .tabs { order: 3; flex-basis: 100%; margin-left: 0; gap: 0; }
-  .tabs button { flex: 1; padding: 10px 8px; white-space: nowrap; }
-  .inside h1 { font-size: 28px; }
-  .tiles { grid-template-columns: 1fr 1fr; }
-  .papers li { grid-template-columns: 1fr auto; gap: 2px 16px; }
-  .papers .paper-date { grid-column: 1; grid-row: 2; font-size: 14px; }
-  .papers .paper-open { grid-column: 2; grid-row: 1 / span 2; }
 }
